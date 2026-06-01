@@ -11,7 +11,7 @@ description: >-
   Linear / Jira / GitHub or similar issues, AGENTS.md-style task briefs, and job-story-titled work items.
 ---
 
-# LLM Issue Scorer
+# Issue Audit
 
 This skill judges whether a work item is specified well enough to hand to an LLM coding agent. It does not judge whether the work is a good idea, or whether the approach is correct — only whether the _brief_ is structurally complete.
 
